@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#12373c" />
+    <meta name="description" content="Catastro independiente de propiedades en venta en Cobquecura y sectores cercanos." />
+    <title>Catastro Costa Ñuble–Maule</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="grain" aria-hidden="true"></div>
+    <header class="topbar">
+      <a class="brand" href="#inicio" aria-label="Ir al inicio">
+        <span class="brand-mark">CØ</span>
+        <span><strong>Catastro Costa</strong><small>Ñuble — Maule</small></span>
+      </a>
+      <div class="freshness">
+        <span class="live-dot"></span>
+        <span>Levantamiento <strong>18 ago 2026</strong></span>
+      </div>
+    </header>
+
+    <main id="inicio">
+      <section class="overview" aria-labelledby="page-title">
+        <div>
+          <p class="eyebrow">Inventario comercial · radio objetivo 50 km</p>
+          <h1 id="page-title">Propiedades costeras,<br /><em>puestas en contexto.</em></h1>
+          <p class="lede">Un catastro verificable de terrenos y casas publicados en Cobquecura y sus alrededores, con alertas de precio, situación documental y ubicación aproximada.</p>
+        </div>
+        <dl class="metrics" aria-label="Resumen del catastro">
+          <div><dt id="metric-total">—</dt><dd>avisos revisados</dd></div>
+          <div><dt id="metric-facebook">—</dt><dd>desde Marketplace</dd></div>
+          <div><dt id="metric-phone">—</dt><dd>con contacto público</dd></div>
+          <div><dt id="metric-sectors">—</dt><dd>sectores cubiertos</dd></div>
+        </dl>
+      </section>
+
+      <section class="notice" aria-label="Aviso importante">
+        <span class="notice-index">01</span>
+        <p><strong>Herramienta de prospección.</strong> Precio, disponibilidad, ubicación exacta, deslindes, títulos y factibilidad de servicios deben confirmarse antes de ofrecer o reservar.</p>
+      </section>
+
+      <section class="catalog" aria-labelledby="catalog-title">
+        <div class="catalog-heading">
+          <div>
+            <p class="eyebrow">Explorar inventario</p>
+            <h2 id="catalog-title"><span id="result-count">—</span> propiedades visibles</h2>
+          </div>
+          <div class="view-switch" aria-label="Cambiar vista">
+            <button class="view-button is-active" data-view="split" type="button">Lista + mapa</button>
+            <button class="view-button" data-view="list" type="button">Sólo lista</button>
+          </div>
+        </div>
+
+        <form class="filters" id="filters" aria-label="Filtros del catastro">
+          <label class="search-field">
+            <span>Buscar</span>
+            <input id="search" type="search" placeholder="Sector, vendedor, característica…" autocomplete="off" />
+          </label>
+          <label><span>Fuente</span><select id="source"><option value="">Todas</option></select></label>
+          <label><span>Tipo</span><select id="type"><option value="">Todos</option></select></label>
+          <label><span>Precio</span>
+            <select id="price">
+              <option value="">Cualquier precio</option>
+              <option value="0-20">Hasta $20 MM</option>
+              <option value="20-50">$20–50 MM</option>
+              <option value="50-100">$50–100 MM</option>
+              <option value="100+">Sobre $100 MM</option>
+              <option value="unknown">Por consultar</option>
+            </select>
+          </label>
+          <label><span>Estado</span>
+            <select id="status">
+              <option value="">Todos</option>
+              <option value="clear">Sin alertas</option>
+              <option value="flagged">Con alertas</option>
+              <option value="phone">Con teléfono</option>
+              <option value="border">Limítrofe 50 km</option>
+            </select>
+          </label>
+          <label><span>Orden</span>
+            <select id="sort">
+              <option value="recommended">Recomendado</option>
+              <option value="price-asc">Menor precio</option>
+              <option value="price-desc">Mayor precio</option>
+              <option value="area-desc">Mayor superficie</option>
+              <option value="distance">Más cerca de Cobquecura</option>
+            </select>
+          </label>
+          <button id="reset" class="reset-button" type="reset">Limpiar filtros</button>
+        </form>
+
+        <div class="workspace" id="workspace">
+          <div class="inventory" id="inventory" aria-live="polite"></div>
+          <aside class="map-panel" aria-label="Mapa aproximado de propiedades">
+            <div class="map-head">
+              <div><span class="map-kicker">Ubicación sectorial</span><strong>Coordenadas aproximadas</strong></div>
+              <span class="map-legend"><i></i> aviso visible</span>
+            </div>
+            <div id="map" class="map"></div>
+            <p class="map-note">Los puntos representan el centro estimado del sector publicado, no el acceso ni los deslindes del predio.</p>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div><span class="brand-mark small">CØ</span><p>Catastro independiente para prospección comercial.<br />No reemplaza estudio de títulos, tasación ni visita a terreno.</p></div>
+      <a href="assets/catalogo.json" download>Descargar datos JSON <span>↓</span></a>
+    </footer>
+
+    <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+    <aside class="drawer" id="drawer" aria-hidden="true" aria-labelledby="drawer-title">
+      <button class="drawer-close" id="drawer-close" type="button" aria-label="Cerrar ficha">Cerrar ×</button>
+      <div id="drawer-content"></div>
+    </aside>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>

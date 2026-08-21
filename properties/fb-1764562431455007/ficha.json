@@ -1,0 +1,24 @@
+{
+  "id": "fb-1764562431455007",
+  "source": "Facebook Marketplace",
+  "source_url": "https://www.facebook.com/marketplace/item/1764562431455007/",
+  "title": "Terreno urbano-comercial al norte de Chanco",
+  "sector": "Chanco norte",
+  "commune": "Chanco",
+  "type": "Terreno",
+  "price_label": "$89.000.000",
+  "price_clp": 89000000,
+  "area_m2": 2500,
+  "lat": -35.728,
+  "lng": -72.527,
+  "precision": "sector_approximate",
+  "seller": "Javier Garreton Kobilic",
+  "phone": null,
+  "description": "Terreno plano de 20,5 x 125 m, a 2 minutos del centro, poste eléctrico cercano y agua por puntera.",
+  "legal": "Rol, planos y escritura informados",
+  "flags": [
+    "Coordenada sectorial estima 50,9 km; confirmar ubicación exacta dentro del radio"
+  ],
+  "distance_km": 50.9,
+  "image": "assets/images/fb-1764562431455007.jpg"
+}

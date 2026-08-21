@@ -1,0 +1,26 @@
+{
+  "id": "yapo-32552140",
+  "source": "Yapo",
+  "source_url": "https://www.yapo.cl/",
+  "source_ref": "ID 32552140",
+  "title": "31.000 m² camino La Bombilla",
+  "sector": "La Achira",
+  "commune": "Cobquecura",
+  "type": "Terreno",
+  "price_label": "$75.000.000",
+  "price_clp": 75000000,
+  "area_m2": 31000,
+  "lat": -36.209,
+  "lng": -72.779,
+  "precision": "sector_approximate",
+  "seller": "Eduardo Carlos",
+  "phone": null,
+  "description": "Terreno plano con agua, electricidad y cierres, camino La Bombilla.",
+  "legal": "Confirmar con vendedor",
+  "flags": [
+    "Enlace directo no confirmado; buscar por ID en Yapo",
+    "Posible relación con aviso Chilepropiedades de La Achira"
+  ],
+  "distance_km": 8.6,
+  "image": null
+}

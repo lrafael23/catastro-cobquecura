@@ -1,0 +1,27 @@
+{
+  "id": "yapo-31373476",
+  "source": "Yapo",
+  "source_url": "https://www.yapo.cl/",
+  "source_ref": "ID 31373476",
+  "title": "Proyecto KEULE con vista al mar",
+  "sector": "Cobquecura",
+  "commune": "Cobquecura",
+  "type": "Terreno",
+  "price_label": "Desde UF 850",
+  "price_clp": 34700000,
+  "area_m2": 5000,
+  "area_note": "Entre 5.000 y 5.814 m²",
+  "lat": -36.139,
+  "lng": -72.769,
+  "precision": "sector_approximate",
+  "seller": "Santamaría",
+  "phone": null,
+  "description": "Proyecto de 37 lotes, 34 con vista al mar; aproximadamente 2 km del centro y 1,8 km de la costa.",
+  "legal": "Confirmar con corredora",
+  "flags": [
+    "Enlace directo no confirmado; buscar por ID en Yapo",
+    "Equivalencia CLP referencial"
+  ],
+  "distance_km": 2.1,
+  "image": null
+}

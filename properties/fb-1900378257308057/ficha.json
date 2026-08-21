@@ -1,0 +1,24 @@
+{
+  "id": "fb-1900378257308057",
+  "source": "Facebook Marketplace",
+  "source_url": "https://www.facebook.com/marketplace/item/1900378257308057/",
+  "title": "Terreno camino a Quilé Miramar",
+  "sector": "Pullay / Quilé Miramar",
+  "commune": "Cobquecura",
+  "type": "Terreno",
+  "price_label": "$50.000.000",
+  "price_clp": 50000000,
+  "area_m2": 5000,
+  "lat": -36.018,
+  "lng": -72.778,
+  "precision": "sector_approximate",
+  "seller": "Florencia Florencia",
+  "phone": null,
+  "description": "Vista al mar, electricidad, agua subterránea, vegetación nativa, zona plana y playa a unos 2 km.",
+  "legal": "No detallado",
+  "flags": [
+    "Aviso clasificado como arriendo/Gratis; descripción indica venta"
+  ],
+  "distance_km": 12.8,
+  "image": "assets/images/fb-1900378257308057.jpg"
+}

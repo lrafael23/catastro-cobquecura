@@ -1,0 +1,24 @@
+{
+  "id": "cp-111060025-laorilla",
+  "source": "Chilepropiedades",
+  "source_url": "https://chilepropiedades.cl/ver-publicacion/venta/cobquecura/terreno/independencia-1/111060025",
+  "title": "Terreno entre Colmuyao y Boca Itata",
+  "sector": "La Orilla",
+  "commune": "Cobquecura",
+  "type": "Terreno",
+  "price_label": "$130.000.000 negociable",
+  "price_clp": 130000000,
+  "area_m2": 7700,
+  "lat": -36.268,
+  "lng": -72.801,
+  "precision": "sector_approximate",
+  "seller": "Nicolás Salazar",
+  "phone": null,
+  "description": "Terreno en sector La Orilla, entre Colmuyao y Boca Itata.",
+  "legal": "Confirmar con corredor",
+  "flags": [
+    "Una misma publicación describe además un segundo predio"
+  ],
+  "distance_km": 15.1,
+  "image": null
+}

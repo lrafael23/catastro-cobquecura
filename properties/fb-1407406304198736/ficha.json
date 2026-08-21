@@ -1,0 +1,25 @@
+{
+  "id": "fb-1407406304198736",
+  "source": "Facebook Marketplace",
+  "source_url": "https://www.facebook.com/marketplace/item/1407406304198736/",
+  "title": "Sitios a cinco minutos de Buchupureo",
+  "sector": "Buchupureo",
+  "commune": "Cobquecura",
+  "type": "Terreno",
+  "price_label": "$60.000.000",
+  "price_clp": 60000000,
+  "area_m2": 2300,
+  "area_note": "Lotes entre 2.300 y 2.700 m²",
+  "lat": -36.078,
+  "lng": -72.788,
+  "precision": "sector_approximate",
+  "seller": "Magdalena Ochoa",
+  "phone": null,
+  "description": "Lotes cercanos a playa; confirmar superficie y unidad disponible.",
+  "legal": "No detallado",
+  "flags": [
+    "Aviso clasificado como arriendo; descripción indica venta"
+  ],
+  "distance_km": 6.1,
+  "image": "assets/images/fb-1407406304198736.jpg"
+}

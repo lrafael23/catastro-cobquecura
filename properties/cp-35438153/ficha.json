@@ -1,0 +1,25 @@
+{
+  "id": "cp-35438153",
+  "source": "Chilepropiedades",
+  "source_url": "https://chilepropiedades.cl/ver-publicacion/venta/cobquecura/terreno/sector-la-achira-pasado-bajada-a-colmuyao/35438153",
+  "title": "Predio grande en La Achira",
+  "sector": "La Achira",
+  "commune": "Cobquecura",
+  "type": "Terreno",
+  "price_label": "$75.000.000",
+  "price_clp": 75000000,
+  "area_m2": 24500,
+  "lat": -36.205,
+  "lng": -72.783,
+  "precision": "sector_approximate",
+  "seller": "Eduardo Segura",
+  "phone": "+56987612231",
+  "description": "Sector La Achira, pasado el acceso a Colmuyao.",
+  "legal": "Confirmar con vendedor",
+  "flags": [
+    "Detalle antiguo menciona $80 millones; listado vigente muestra $75 millones",
+    "Posible relación con aviso Yapo del mismo vendedor"
+  ],
+  "distance_km": 8.1,
+  "image": null
+}

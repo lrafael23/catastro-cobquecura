@@ -1,0 +1,26 @@
+{
+  "id": "yapo-32189031",
+  "source": "Yapo",
+  "source_url": "https://www.yapo.cl/",
+  "source_ref": "ID 32189031",
+  "title": "Lote económico en condominio con laguna",
+  "sector": "Cobquecura",
+  "commune": "Cobquecura",
+  "type": "Terreno",
+  "price_label": "$31.500.000",
+  "price_clp": 31500000,
+  "area_m2": 5000,
+  "lat": -36.121,
+  "lng": -72.776,
+  "precision": "sector_approximate",
+  "seller": "Lyon y Balmaceda",
+  "phone": null,
+  "description": "Lote de 5.000 m² en el mismo desarrollo de condominio con laguna.",
+  "legal": "Confirmar con corredora",
+  "flags": [
+    "Enlace directo no confirmado; buscar por ID en Yapo",
+    "Mismo proyecto que otros avisos Yapo"
+  ],
+  "distance_km": 1.8,
+  "image": null
+}

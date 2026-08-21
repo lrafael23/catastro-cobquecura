@@ -1,0 +1,24 @@
+{
+  "id": "fb-1471132897712493",
+  "source": "Facebook Marketplace",
+  "source_url": "https://www.facebook.com/marketplace/item/1471132897712493/",
+  "title": "Una hectárea con casa rústica en Maitén",
+  "sector": "Maitén",
+  "commune": "Quirihue",
+  "type": "Casa con terreno",
+  "price_label": "$45.000.000",
+  "price_clp": 45000000,
+  "area_m2": 10000,
+  "lat": -36.316,
+  "lng": -72.558,
+  "precision": "sector_approximate",
+  "seller": "Sol De Mar",
+  "phone": null,
+  "description": "Casa rústica, pozo, electricidad y viñedo; aproximadamente 25 minutos de Quirihue.",
+  "legal": "No detallado",
+  "flags": [
+    "Aviso conserva referencias a precio anterior/comisión"
+  ],
+  "distance_km": 29.2,
+  "image": "assets/images/fb-1471132897712493.jpg"
+}

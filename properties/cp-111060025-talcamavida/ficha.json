@@ -1,0 +1,24 @@
+{
+  "id": "cp-111060025-talcamavida",
+  "source": "Chilepropiedades",
+  "source_url": "https://chilepropiedades.cl/ver-publicacion/venta/cobquecura/terreno/independencia-1/111060025",
+  "title": "Vega agrícola de 3,4 ha en Talcamávida",
+  "sector": "Talcamávida",
+  "commune": "Cobquecura",
+  "type": "Terreno",
+  "price_label": "$175.000.000 negociable",
+  "price_clp": 175000000,
+  "area_m2": 34000,
+  "lat": -36.101,
+  "lng": -72.754,
+  "precision": "sector_approximate",
+  "seller": "Nicolás Salazar",
+  "phone": null,
+  "description": "Predio agrícola con estero y postes eléctricos cercanos.",
+  "legal": "Confirmar con corredor",
+  "flags": [
+    "Una misma publicación describe además un segundo predio"
+  ],
+  "distance_km": 4.8,
+  "image": null
+}

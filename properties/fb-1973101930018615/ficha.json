@@ -1,0 +1,24 @@
+{
+  "id": "fb-1973101930018615",
+  "source": "Facebook Marketplace",
+  "source_url": "https://www.facebook.com/marketplace/item/1973101930018615/",
+  "title": "Parcela con casa en obra en Quirihue",
+  "sector": "Quirihue rural",
+  "commune": "Quirihue",
+  "type": "Casa con terreno",
+  "price_label": "$25.000.000",
+  "price_clp": 25000000,
+  "area_m2": 5000,
+  "lat": -36.287,
+  "lng": -72.555,
+  "precision": "sector_approximate",
+  "seller": "Maikol Gutierrez Muñoz",
+  "phone": null,
+  "description": "Casa aproximadamente 60% construida; acepta vehículo más diferencia.",
+  "legal": "No detallado",
+  "flags": [
+    "Confirmar permisos, recepción y estado de la obra"
+  ],
+  "distance_km": 27.2,
+  "image": "assets/images/fb-1973101930018615.jpg"
+}

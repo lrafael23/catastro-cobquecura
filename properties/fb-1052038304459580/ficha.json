@@ -1,0 +1,24 @@
+{
+  "id": "fb-1052038304459580",
+  "source": "Facebook Marketplace",
+  "source_url": "https://www.facebook.com/marketplace/item/1052038304459580/",
+  "title": "Parcela con acceso a playa en Puente Tregualemu",
+  "sector": "Puente Tregualemu",
+  "commune": "Pelluhue",
+  "type": "Terreno",
+  "price_label": "UF 2.700",
+  "price_clp": 110300000,
+  "area_m2": 5000,
+  "lat": -35.953,
+  "lng": -72.744,
+  "precision": "sector_approximate",
+  "seller": "Alfonso Sotomayor",
+  "phone": null,
+  "description": "Lote 7 con pozo propio, electricidad soterrada, portón, camino, cierre, riego y acceso a playa.",
+  "legal": "Rol propio según aviso",
+  "flags": [
+    "Precio publicado como $1/mes; se usa el valor de la descripción"
+  ],
+  "distance_km": 20.4,
+  "image": "assets/images/fb-1052038304459580.jpg"
+}

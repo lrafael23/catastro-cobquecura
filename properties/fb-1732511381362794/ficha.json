@@ -1,0 +1,25 @@
+{
+  "id": "fb-1732511381362794",
+  "source": "Facebook Marketplace",
+  "source_url": "https://www.facebook.com/marketplace/item/1732511381362794/",
+  "title": "Dos lotes rurales en Chovellén",
+  "sector": "Chovellén",
+  "commune": "Pelluhue",
+  "type": "Terreno",
+  "price_label": "$17.000.000 c/u",
+  "price_clp": 17000000,
+  "area_m2": 5800,
+  "area_note": "El aviso menciona 5.800 y 10.600 m²; confirmar distribución",
+  "lat": -35.879,
+  "lng": -72.651,
+  "precision": "sector_approximate",
+  "seller": "Alberto Díaz Simunovic",
+  "phone": null,
+  "description": "Vegetación nativa, acceso por camino y aproximadamente 7 km de la playa.",
+  "legal": "Roles propios según aviso",
+  "flags": [
+    "Superficies individuales no completamente claras"
+  ],
+  "distance_km": 30.9,
+  "image": "assets/images/fb-1732511381362794.jpg"
+}

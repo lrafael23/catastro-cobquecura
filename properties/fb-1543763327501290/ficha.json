@@ -1,0 +1,25 @@
+{
+  "id": "fb-1543763327501290",
+  "source": "Facebook Marketplace",
+  "source_url": "https://www.facebook.com/marketplace/item/1543763327501290/",
+  "title": "Parcela de 5.000 m² en Tregualemu",
+  "sector": "Tregualemu",
+  "commune": "Pelluhue",
+  "type": "Terreno",
+  "price_label": "$15.000.000 en descripción",
+  "price_clp": 15000000,
+  "area_m2": 5000,
+  "lat": -35.963,
+  "lng": -72.751,
+  "precision": "sector_approximate",
+  "seller": "Edward Montero Cádiz",
+  "phone": null,
+  "description": "Rol individual, pozo/puntera, electricidad cercana, camino y acceso a playa.",
+  "legal": "Rol individual según aviso",
+  "flags": [
+    "Título muestra $45.000.000 y descripción $15.000.000",
+    "Posible duplicado/variante de otro aviso de Tregualemu"
+  ],
+  "distance_km": 19.2,
+  "image": "assets/images/fb-1543763327501290.jpg"
+}

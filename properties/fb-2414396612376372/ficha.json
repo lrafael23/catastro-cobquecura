@@ -1,0 +1,22 @@
+{
+  "id": "fb-2414396612376372",
+  "source": "Facebook Marketplace",
+  "source_url": "https://www.facebook.com/marketplace/item/2414396612376372/",
+  "title": "Parcela con estero en Cajón de Mela",
+  "sector": "Cajón de Mela",
+  "commune": "Cobquecura",
+  "type": "Terreno",
+  "price_label": "$33.000.000 negociable",
+  "price_clp": 33000000,
+  "area_m2": 5000,
+  "lat": -36.192,
+  "lng": -72.701,
+  "precision": "sector_approximate",
+  "seller": "Florencia Florencia",
+  "phone": null,
+  "description": "Electricidad, agua, estero y sector de vega informados por la vendedora.",
+  "legal": "No detallado",
+  "flags": [],
+  "distance_km": 10.4,
+  "image": "assets/images/fb-2414396612376372.jpg"
+}

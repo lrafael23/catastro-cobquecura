@@ -1,0 +1,24 @@
+{
+  "id": "fb-1012646947769607",
+  "source": "Facebook Marketplace",
+  "source_url": "https://www.facebook.com/marketplace/item/1012646947769607/",
+  "title": "Parcela con pozo cerca de playa en Tregualemu",
+  "sector": "Tregualemu",
+  "commune": "Pelluhue",
+  "type": "Terreno",
+  "price_label": "$60.000.000",
+  "price_clp": 60000000,
+  "area_m2": 5000,
+  "lat": -35.957,
+  "lng": -72.747,
+  "precision": "sector_approximate",
+  "seller": "Edward Montero Cádiz",
+  "phone": null,
+  "description": "Rol propio, pozo, electricidad preparada, acceso por ruta principal y cercanía a playa.",
+  "legal": "Rol propio según aviso",
+  "flags": [
+    "Posible duplicado/variante del aviso Tregualemu de precio contradictorio"
+  ],
+  "distance_km": 19.9,
+  "image": "assets/images/fb-1012646947769607.jpg"
+}

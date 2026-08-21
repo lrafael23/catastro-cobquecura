@@ -1,0 +1,22 @@
+{
+  "id": "fb-839494898873955",
+  "source": "Facebook Marketplace",
+  "source_url": "https://www.facebook.com/marketplace/item/839494898873955/",
+  "title": "Tiny house con terreno en Taucú",
+  "sector": "Taucú",
+  "commune": "Cobquecura",
+  "type": "Casa con terreno",
+  "price_label": "$58.000.000 negociable",
+  "price_clp": 58000000,
+  "area_m2": 2000,
+  "lat": -36.105,
+  "lng": -72.795,
+  "precision": "sector_approximate",
+  "seller": "Florencia Florencia",
+  "phone": null,
+  "description": "Cabaña tipo tiny house, electricidad, agua, vega y río; aproximadamente 1 km de la playa.",
+  "legal": "No detallado",
+  "flags": [],
+  "distance_km": 3.1,
+  "image": "assets/images/fb-839494898873955.jpg"
+}

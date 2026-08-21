@@ -1,0 +1,6 @@
+outputs/
+contact-sheet.jpg
+properties/**/photos/pantalla.jpg
+*.log
+*.tmp
+Thumbs.db

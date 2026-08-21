@@ -1,0 +1,26 @@
+{
+  "id": "yapo-32147630",
+  "source": "Yapo",
+  "source_url": "https://www.yapo.cl/",
+  "source_ref": "ID 32147630",
+  "title": "Parcela en condominio con laguna",
+  "sector": "Cobquecura",
+  "commune": "Cobquecura",
+  "type": "Terreno",
+  "price_label": "$39.000.000",
+  "price_clp": 39000000,
+  "area_m2": 5000,
+  "lat": -36.116,
+  "lng": -72.776,
+  "precision": "sector_approximate",
+  "seller": "Procasa",
+  "phone": null,
+  "description": "Parcela de 5.000 m² en proyecto con laguna y equipamiento común.",
+  "legal": "Confirmar con corredora",
+  "flags": [
+    "Enlace directo no confirmado; buscar por ID en Yapo",
+    "Mismo proyecto que otros avisos Yapo"
+  ],
+  "distance_km": 2.3,
+  "image": null
+}

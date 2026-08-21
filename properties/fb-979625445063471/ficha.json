@@ -1,0 +1,22 @@
+{
+  "id": "fb-979625445063471",
+  "source": "Facebook Marketplace",
+  "source_url": "https://www.facebook.com/marketplace/item/979625445063471/",
+  "title": "Parcela rural cerca de Trehuaco",
+  "sector": "Trehuaco rural",
+  "commune": "Trehuaco",
+  "type": "Terreno",
+  "price_label": "$4.500.000",
+  "price_clp": 4500000,
+  "area_m2": 2130,
+  "lat": -36.395,
+  "lng": -72.655,
+  "precision": "sector_approximate",
+  "seller": "Jose Manuel Caceres Parra",
+  "phone": null,
+  "description": "Aproximadamente 15 km de Coelemu/Trehuaco; documentación y rol propio informados.",
+  "legal": "Rol propio según aviso",
+  "flags": [],
+  "distance_km": 31.6,
+  "image": "assets/images/fb-979625445063471.jpg"
+}

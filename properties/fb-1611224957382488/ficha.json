@@ -1,0 +1,24 @@
+{
+  "id": "fb-1611224957382488",
+  "source": "Facebook Marketplace",
+  "source_url": "https://www.facebook.com/marketplace/item/1611224957382488/",
+  "title": "Terreno urbano en Peuño Bajo",
+  "sector": "Peuño Bajo",
+  "commune": "Pelluhue",
+  "type": "Terreno",
+  "price_label": "$48.000.000",
+  "price_clp": 48000000,
+  "area_m2": 900,
+  "lat": -35.867,
+  "lng": -72.646,
+  "precision": "sector_approximate",
+  "seller": "Garretoni",
+  "phone": null,
+  "description": "Plano, uso comercial/cabañas/vivienda, ruta M-80-N junto a minimarket Los Pimos; 5 minutos de Curanipe.",
+  "legal": "El aviso menciona cesión de derechos y también planos/escritura al día",
+  "flags": [
+    "Revisión legal prioritaria por cesión de derechos"
+  ],
+  "distance_km": 32.3,
+  "image": "assets/images/fb-1611224957382488.jpg"
+}

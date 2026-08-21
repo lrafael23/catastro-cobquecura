@@ -1,0 +1,22 @@
+{
+  "id": "fb-1620250155750736",
+  "source": "Facebook Marketplace",
+  "source_url": "https://www.facebook.com/marketplace/item/1620250155750736/",
+  "title": "Casa con 2 ha en San José",
+  "sector": "San José / La Rinconada",
+  "commune": "Cobquecura",
+  "type": "Casa con terreno",
+  "price_label": "$100.000.000",
+  "price_clp": 100000000,
+  "area_m2": 20000,
+  "lat": -36.225,
+  "lng": -72.682,
+  "precision": "sector_approximate",
+  "seller": "Sol De Mar",
+  "phone": null,
+  "description": "Casa con 3 dormitorios y 1 baño; pozo, electricidad, vertiente, bosque nativo y eucaliptus.",
+  "legal": "No detallado",
+  "flags": [],
+  "distance_km": 14.2,
+  "image": "assets/images/fb-1620250155750736.jpg"
+}

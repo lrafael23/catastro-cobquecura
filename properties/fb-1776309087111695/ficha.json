@@ -1,0 +1,24 @@
+{
+  "id": "fb-1776309087111695",
+  "source": "Facebook Marketplace",
+  "source_url": "https://www.facebook.com/marketplace/item/1776309087111695/",
+  "title": "Sitio urbano esquina en Trehuaco",
+  "sector": "Centro de Trehuaco",
+  "commune": "Trehuaco",
+  "type": "Terreno",
+  "price_label": "Consultar",
+  "price_clp": null,
+  "area_m2": 637,
+  "lat": -36.432,
+  "lng": -72.665,
+  "precision": "sector_approximate",
+  "seller": "José Lizana",
+  "phone": null,
+  "description": "Esquina Juan Mackenna con Pasaje Las Rosas, frente a Bomberos; factibilidad de agua, luz y alcantarillado.",
+  "legal": "No detallado",
+  "flags": [
+    "Aviso publicado como Gratis; consultar precio"
+  ],
+  "distance_km": 35.1,
+  "image": "assets/images/fb-1776309087111695.jpg"
+}

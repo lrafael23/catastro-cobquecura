@@ -1,0 +1,22 @@
+{
+  "id": "fb-1274307414897957",
+  "source": "Facebook Marketplace",
+  "source_url": "https://www.facebook.com/marketplace/item/1274307414897957/",
+  "title": "Terreno amplio en Pullay",
+  "sector": "Pullay",
+  "commune": "Cobquecura",
+  "type": "Terreno",
+  "price_label": "$42.000.000",
+  "price_clp": 42000000,
+  "area_m2": 3048,
+  "lat": -36.002,
+  "lng": -72.793,
+  "precision": "sector_approximate",
+  "seller": "Juan Domínguez",
+  "phone": null,
+  "description": "Rol propio, acceso y servicios cercanos; sector costero con actividades deportivas.",
+  "legal": "Rol propio según aviso",
+  "flags": [],
+  "distance_km": 14.5,
+  "image": "assets/images/fb-1274307414897957.jpg"
+}

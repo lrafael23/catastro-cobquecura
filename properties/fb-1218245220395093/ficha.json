@@ -1,0 +1,25 @@
+{
+  "id": "fb-1218245220395093",
+  "source": "Facebook Marketplace",
+  "source_url": "https://www.facebook.com/marketplace/item/1218245220395093/",
+  "title": "Sitio plano con vista al mar en Curanipe",
+  "sector": "Curanipe",
+  "commune": "Pelluhue",
+  "type": "Terreno",
+  "price_label": "$15.900.000",
+  "price_clp": 15900000,
+  "area_m2": 300,
+  "lat": -35.847,
+  "lng": -72.634,
+  "precision": "sector_approximate",
+  "seller": "Corretaje San Javier",
+  "phone": "+56996887014",
+  "description": "Sitio plano, alto, vista al mar y agua potable; comisión comprador 2%.",
+  "legal": "Rol matriz; regularización pendiente",
+  "flags": [
+    "Regularización/subdivisión pendiente",
+    "Posible duplicado del aviso Curanipe de $25 millones"
+  ],
+  "distance_km": 34.7,
+  "image": "assets/images/fb-1218245220395093.jpg"
+}

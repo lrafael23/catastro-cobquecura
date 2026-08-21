@@ -1,0 +1,24 @@
+{
+  "id": "fb-1949855225664246",
+  "source": "Facebook Marketplace",
+  "source_url": "https://www.facebook.com/marketplace/item/1949855225664246/",
+  "title": "Casa de tres pisos con locales en Pelluhue",
+  "sector": "Pelluhue",
+  "commune": "Pelluhue",
+  "type": "Casa",
+  "price_label": "Consultar",
+  "price_clp": null,
+  "area_m2": null,
+  "lat": -35.815,
+  "lng": -72.572,
+  "precision": "sector_approximate",
+  "seller": "Jerman Moya",
+  "phone": "+56992979612",
+  "description": "A un minuto en vehículo de la plaza, vista al mar, dos locales comerciales, cabaña superior para seis y estacionamiento; amoblada.",
+  "legal": "No detallado",
+  "flags": [
+    "Aviso publicado como Gratis; consultar precio y superficie"
+  ],
+  "distance_km": 40.4,
+  "image": "assets/images/fb-1949855225664246.jpg"
+}

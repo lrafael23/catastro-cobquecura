@@ -1,0 +1,24 @@
+{
+  "id": "fb-1375165984472323",
+  "source": "Facebook Marketplace",
+  "source_url": "https://www.facebook.com/marketplace/item/1375165984472323/",
+  "title": "Sitios de 300 m² en Pahuil",
+  "sector": "Pahuil",
+  "commune": "Chanco",
+  "type": "Terreno",
+  "price_label": "$18.000.000",
+  "price_clp": 18000000,
+  "area_m2": 300,
+  "lat": -35.769,
+  "lng": -72.558,
+  "precision": "sector_approximate",
+  "seller": "Chela Maxibeer",
+  "phone": null,
+  "description": "Lotes de 15 x 20 m al borde de camino; el aviso indica roles individuales y acepta vehículo 4x4 como parte de pago.",
+  "legal": "Roles individuales según aviso",
+  "flags": [
+    "Precio público de $1 usado como marcador"
+  ],
+  "distance_km": 45.5,
+  "image": "assets/images/fb-1375165984472323.jpg"
+}

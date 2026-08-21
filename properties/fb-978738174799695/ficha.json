@@ -1,0 +1,23 @@
+{
+  "id": "fb-978738174799695",
+  "source": "Facebook Marketplace",
+  "source_url": "https://www.facebook.com/marketplace/item/978738174799695/",
+  "title": "Casa y 6.300 m² en La Orilla",
+  "sector": "La Orilla",
+  "commune": "Cobquecura",
+  "type": "Casa con terreno",
+  "price_label": "$105.000.000",
+  "price_clp": 105000000,
+  "area_m2": 6300,
+  "built_m2": 54,
+  "lat": -36.269,
+  "lng": -72.803,
+  "precision": "sector_approximate",
+  "seller": "Soto Mari",
+  "phone": null,
+  "description": "Casa de 3 dormitorios, estar, cocina, baño y bodega; camino principal, estero y playa a 3 minutos.",
+  "legal": "Rol e inscripción CBR informados",
+  "flags": [],
+  "distance_km": 15.2,
+  "image": "assets/images/fb-978738174799695.jpg"
+}

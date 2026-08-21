@@ -1,0 +1,24 @@
+{
+  "id": "fb-1719737562372614",
+  "source": "Facebook Marketplace",
+  "source_url": "https://www.facebook.com/marketplace/item/1719737562372614/",
+  "title": "Sitio de 300 m² en Trehuaco",
+  "sector": "Trehuaco",
+  "commune": "Trehuaco",
+  "type": "Terreno",
+  "price_label": "Consultar",
+  "price_clp": null,
+  "area_m2": 300,
+  "lat": -36.435,
+  "lng": -72.671,
+  "precision": "sector_approximate",
+  "seller": "Carlos Martinez",
+  "phone": null,
+  "description": "Medidas aproximadas 12 x 25 m, pasaje frente al cementerio; venta directa del propietario.",
+  "legal": "No detallado",
+  "flags": [
+    "Aviso publicado como Gratis; consultar precio"
+  ],
+  "distance_km": 35.3,
+  "image": "assets/images/fb-1719737562372614.jpg"
+}

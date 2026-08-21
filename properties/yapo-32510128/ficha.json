@@ -1,0 +1,25 @@
+{
+  "id": "yapo-32510128",
+  "source": "Yapo",
+  "source_url": "https://www.yapo.cl/",
+  "source_ref": "ID 32510128",
+  "title": "Cuatro parcelas junto a Los Queules",
+  "sector": "Los Queules",
+  "commune": "Cobquecura",
+  "type": "Terreno",
+  "price_label": "$35.000.000 c/u",
+  "price_clp": 35000000,
+  "area_m2": 5000,
+  "lat": -36.158,
+  "lng": -72.737,
+  "precision": "sector_approximate",
+  "seller": "Greene",
+  "phone": null,
+  "description": "Cuatro lotes contiguos de 5.000 m², con agua y electricidad cercanas.",
+  "legal": "Confirmar con corredora",
+  "flags": [
+    "Enlace directo no confirmado; buscar por ID en Yapo"
+  ],
+  "distance_km": 5.6,
+  "image": null
+}

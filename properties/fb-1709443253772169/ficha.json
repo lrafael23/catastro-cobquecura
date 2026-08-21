@@ -1,0 +1,26 @@
+{
+  "id": "fb-1709443253772169",
+  "source": "Facebook Marketplace",
+  "source_url": "https://www.facebook.com/marketplace/item/1709443253772169/",
+  "title": "Predio de 3 ha en Quirao",
+  "sector": "Quirao",
+  "commune": "Ninhue",
+  "type": "Terreno",
+  "price_label": "$55.000.000",
+  "price_clp": 55000000,
+  "area_m2": 30000,
+  "lat": -36.376,
+  "lng": -72.414,
+  "precision": "sector_approximate",
+  "seller": "Jose Andrades",
+  "phone": null,
+  "description": "Predio rural en Quirao; el aviso usa imágenes de documentación y entrega pocos detalles físicos.",
+  "legal": "Revisar documentos mostrados en el aviso",
+  "flags": [
+    "Aviso clasificado como arriendo; descripción indica venta",
+    "Sector limítrofe: confirmar radio de 50 km",
+    "Posible duplicado/relación con predio Quirao de $12 millones"
+  ],
+  "distance_km": 43.3,
+  "image": "assets/images/fb-1709443253772169.jpg"
+}

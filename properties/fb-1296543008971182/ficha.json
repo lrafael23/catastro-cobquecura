@@ -1,0 +1,25 @@
+{
+  "id": "fb-1296543008971182",
+  "source": "Facebook Marketplace",
+  "source_url": "https://www.facebook.com/marketplace/item/1296543008971182/",
+  "title": "Parcela natural en Poilhuiln",
+  "sector": "Poilhuiln",
+  "commune": "Pelluhue",
+  "type": "Terreno",
+  "price_label": "$7.000.000",
+  "price_clp": 7000000,
+  "area_m2": 5000,
+  "lat": -35.811,
+  "lng": -72.606,
+  "precision": "sector_approximate",
+  "seller": "Almendra Antonia Ortega Muñoz",
+  "phone": null,
+  "description": "Terreno semi-plano, entorno natural y aproximadamente 10 minutos del camino principal.",
+  "legal": "Rol propio según aviso",
+  "flags": [
+    "Aviso clasificado como arriendo; descripción indica venta",
+    "Distancias descritas de forma poco clara"
+  ],
+  "distance_km": 39.4,
+  "image": "assets/images/fb-1296543008971182.jpg"
+}

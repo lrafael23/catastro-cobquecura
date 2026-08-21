@@ -1,0 +1,25 @@
+{
+  "id": "fb-1587028762930404",
+  "source": "Facebook Marketplace",
+  "source_url": "https://www.facebook.com/marketplace/item/1587028762930404/",
+  "title": "Sitio con vista al mar en Curanipe",
+  "sector": "Curanipe",
+  "commune": "Pelluhue",
+  "type": "Terreno",
+  "price_label": "$25.000.000",
+  "price_clp": 25000000,
+  "area_m2": 300,
+  "lat": -35.849,
+  "lng": -72.637,
+  "precision": "sector_approximate",
+  "seller": "Diego Ignacio Zúñiga",
+  "phone": null,
+  "description": "Sitio alto con vista al mar; proceso de subdivisión pendiente.",
+  "legal": "Sólo rol matriz; rol propio pendiente",
+  "flags": [
+    "Regularización/subdivisión pendiente",
+    "Posible duplicado del aviso Curanipe de $15,9 millones"
+  ],
+  "distance_km": 34.4,
+  "image": "assets/images/fb-1587028762930404.jpg"
+}

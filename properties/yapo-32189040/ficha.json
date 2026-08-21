@@ -1,0 +1,26 @@
+{
+  "id": "yapo-32189040",
+  "source": "Yapo",
+  "source_url": "https://www.yapo.cl/",
+  "source_ref": "ID 32189040",
+  "title": "Parcela en condominio con laguna",
+  "sector": "Cobquecura",
+  "commune": "Cobquecura",
+  "type": "Terreno",
+  "price_label": "$50.000.000",
+  "price_clp": 50000000,
+  "area_m2": 5000,
+  "lat": -36.118,
+  "lng": -72.773,
+  "precision": "sector_approximate",
+  "seller": "Lyon y Balmaceda",
+  "phone": null,
+  "description": "Condominio de parcelas con laguna y espacios comunes.",
+  "legal": "Confirmar con corredora",
+  "flags": [
+    "Enlace directo no confirmado; buscar por ID en Yapo",
+    "Mismo proyecto que otros avisos Yapo"
+  ],
+  "distance_km": 2.3,
+  "image": null
+}

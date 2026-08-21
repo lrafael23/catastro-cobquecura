@@ -1,0 +1,22 @@
+{
+  "id": "fb-3097326340470977",
+  "source": "Facebook Marketplace",
+  "source_url": "https://www.facebook.com/marketplace/item/3097326340470977/",
+  "title": "Una hectárea en Santa Amalia",
+  "sector": "Santa Amalia",
+  "commune": "Cobquecura",
+  "type": "Terreno",
+  "price_label": "$40.000.000 negociable",
+  "price_clp": 40000000,
+  "area_m2": 10000,
+  "lat": -36.145,
+  "lng": -72.744,
+  "precision": "sector_approximate",
+  "seller": "Claudio Lopez",
+  "phone": null,
+  "description": "Bosque nativo y claros, aproximadamente 5 minutos del centro; factibilidad de agua y electricidad.",
+  "legal": "Único dueño y rol propio según aviso",
+  "flags": [],
+  "distance_km": 4.4,
+  "image": "assets/images/fb-3097326340470977.jpg"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "fb-1298366185219520",
+  "source": "Facebook Marketplace",
+  "source_url": "https://www.facebook.com/marketplace/item/1298366185219520/",
+  "title": "Casa regularizada en Buchupureo",
+  "sector": "Buchupureo",
+  "commune": "Cobquecura",
+  "type": "Casa con terreno",
+  "price_label": "$80.000.000",
+  "price_clp": 80000000,
+  "area_m2": 641,
+  "built_m2": 90,
+  "lat": -36.081,
+  "lng": -72.789,
+  "precision": "sector_approximate",
+  "seller": "Bernardita Orellana Vega",
+  "phone": null,
+  "description": "Cabaña principal de 70 m², 2 dormitorios y 1 baño; bodega/taller de 20 m² con baño, frutales y camino pavimentado.",
+  "legal": "Regularizada, inscrita en CBR, rol propio; exenta de contribuciones según aviso",
+  "flags": [
+    "Aviso clasificado como arriendo; descripción indica venta"
+  ],
+  "distance_km": 5.7,
+  "image": "assets/images/fb-1298366185219520.jpg"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "fb-1521593565950157",
+  "source": "Facebook Marketplace",
+  "source_url": "https://www.facebook.com/marketplace/item/1521593565950157/",
+  "title": "Terreno alto con vista al mar",
+  "sector": "Cobquecura",
+  "commune": "Cobquecura",
+  "type": "Terreno",
+  "price_label": "$55.000.000",
+  "price_clp": 55000000,
+  "area_m2": 2500,
+  "lat": -36.127,
+  "lng": -72.781,
+  "precision": "sector_approximate",
+  "seller": "Pande Piedra",
+  "phone": null,
+  "description": "Rol propio, zona alta, vista al mar, a un minuto del pueblo y posibilidad de conexión de agua.",
+  "legal": "Rol propio según aviso",
+  "flags": [],
+  "distance_km": 1.1,
+  "image": "assets/images/fb-1521593565950157.jpg"
+}

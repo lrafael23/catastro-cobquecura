@@ -1,0 +1,24 @@
+{
+  "id": "fb-2425622624548504",
+  "source": "Facebook Marketplace",
+  "source_url": "https://www.facebook.com/marketplace/item/2425622624548504/",
+  "title": "Parcelas de 5.000 m² cerca de Quirihue",
+  "sector": "Quirihue rural",
+  "commune": "Quirihue",
+  "type": "Terreno",
+  "price_label": "$7.900.000",
+  "price_clp": 7900000,
+  "area_m2": 5000,
+  "lat": -36.278,
+  "lng": -72.548,
+  "precision": "sector_approximate",
+  "seller": "Cristian Rodrigo Pino Lavin",
+  "phone": null,
+  "description": "Proyecto de 30 lotes, documentos al día, a 12 minutos de Quirihue y 25 de playa de Cobquecura.",
+  "legal": "Rol y documentación al día según aviso",
+  "flags": [
+    "Precio corresponde a unidad promocional; promedio indicado $13 millones"
+  ],
+  "distance_km": 27.1,
+  "image": "assets/images/fb-2425622624548504.jpg"
+}

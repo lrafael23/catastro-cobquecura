@@ -1,0 +1,24 @@
+{
+  "id": "fb-2211936126274353",
+  "source": "Facebook Marketplace",
+  "source_url": "https://www.facebook.com/marketplace/item/2211936126274353/",
+  "title": "Terreno de 1,5 ha cerca de Pelluhue",
+  "sector": "Pelluhue rural",
+  "commune": "Pelluhue",
+  "type": "Terreno",
+  "price_label": "Consultar",
+  "price_clp": null,
+  "area_m2": 15000,
+  "lat": -35.819,
+  "lng": -72.574,
+  "precision": "sector_approximate",
+  "seller": "Gabriel Alexis Leal Yáñez",
+  "phone": null,
+  "description": "Factibilidad eléctrica, agua mediante pozo/puntera; a 10 minutos de río y playa y 400 m del camino.",
+  "legal": "Rol propio según aviso",
+  "flags": [
+    "Precio de $1.111 usado como marcador; consultar valor real"
+  ],
+  "distance_km": 39.9,
+  "image": "assets/images/fb-2211936126274353.jpg"
+}

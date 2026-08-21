@@ -1,0 +1,24 @@
+{
+  "id": "fb-27352883134350040",
+  "source": "Facebook Marketplace",
+  "source_url": "https://www.facebook.com/marketplace/item/27352883134350040/",
+  "title": "Sitio costero de 1.645 m²",
+  "sector": "Cobquecura",
+  "commune": "Cobquecura",
+  "type": "Terreno",
+  "price_label": "$68.990.000",
+  "price_clp": 68990000,
+  "area_m2": 1645,
+  "lat": -36.136,
+  "lng": -72.796,
+  "precision": "sector_approximate",
+  "seller": "Karen Prop",
+  "phone": "+56921917915",
+  "description": "A pasos de la playa, vista a roqueríos; agua potable, puntera, electricidad y salida a playa informadas.",
+  "legal": "No detallado",
+  "flags": [
+    "Descripción menciona $69.990.000; confirmar precio vigente"
+  ],
+  "distance_km": 0.6,
+  "image": "assets/images/fb-27352883134350040.jpg"
+}
